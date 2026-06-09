@@ -1,0 +1,166 @@
+/* Styling Foundations */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+}
+
+/* Central Card Box Layout */
+.form-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+.form-header {
+    margin-bottom: 2rem;
+}
+
+.form-header h2 {
+    color: #1e293b;
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.form-header p {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+/* Individual Form Component Layouts */
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    color: #1e293b;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+/* Interactive Input Validation Focus Actions */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+/* Invalid Element Fallback Highlight Rules */
+.form-group.invalid-input input,
+.form-group.invalid-input textarea {
+    border-color: #ef4444;
+    background-color: #fef2f2;
+}
+
+.form-group.invalid-input input:focus,
+.form-group.invalid-input textarea:focus {
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+/* Dynamic Hidden Message Node Rules */
+.error-message {
+    color: #ef4444;
+    font-size: 0.825rem;
+    margin-top: 0.35rem;
+    font-weight: 500;
+    display: none;
+}
+
+.form-group.invalid-input .error-message {
+    display: block;
+}
+
+/* Custom Interactive Submission Action Button */
+.submit-btn {
+    width: 100%;
+    background-color: #4f46e5;
+    color: #ffffff;
+    border: none;
+    padding: 0.85rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: 0.5rem;
+}
+
+.submit-btn:hover {
+    background-color: #4338ca;
+}
+
+/* Post-Submission Success Output Block */
+.success-panel {
+    display: none;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.success-panel.error-active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: fadeIn 0.4s ease forwards;
+}
+
+.success-icon {
+    width: 60px;
+    height: 60px;
+    background-color: #dcfce7;
+    color: #15803d;
+    font-size: 1.75rem;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1.25rem;
+}
+
+.success-panel h3 {
+    color: #111827;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.success-panel p {
+    color: #4b5563;
+    font-size: 0.975rem;
+    line-height: 1.5;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}

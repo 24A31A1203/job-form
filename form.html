@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="formstyle.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="form-header">
+            <h2>Apply for Career Opportunities</h2>
+            <p>Please fill out the form below to submit your application details.</p>
+        </div>
+
+        <!-- Main Form Frame -->
+        <form id="applicationForm" novalidate>
+            
+            <!-- Full Name Input Group -->
+            <div class="form-group" id="nameGroup">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="John Doe">
+                <span class="error-message">Name cannot be blank.</span>
+            </div>
+
+            <!-- Email Address Input Group -->
+            <div class="form-group" id="emailGroup">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="john.doe@example.com">
+                <span class="error-message">Enter a valid email address format.</span>
+            </div>
+
+            <!-- Phone Number Input Group -->
+            <div class="form-group" id="phoneGroup">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="9876543210">
+                <span class="error-message">Enter a valid 10-digit phone number.</span>
+            </div>
+
+            <!-- Message/Cover Letter Textarea Group -->
+            <div class="form-group" id="messageGroup">
+                <label for="message">Cover Letter / Message</label>
+                <textarea id="message" rows="5" placeholder="Tell us briefly why you are a great fit for this engineering role..."></textarea>
+                <span class="error-message">Message must be at least 20 characters long.</span>
+            </div>
+
+            <!-- Action Button -->
+            <button type="submit" class="submit-btn">Submit Application</button>
+        </form>
+
+        <!-- Global Submission Success UI Panel -->
+        <div id="successPanel" class="success-panel">
+            <div class="success-icon">✓</div>
+            <h3>Application Received!</h3>
+            <p>Thank you for applying. Our recruiting coordination team will review your credentials and follow up via email shortly.</p>
+        </div>
+    </div>
+
+    <script src="scriptform.js"></script>
+</body>
+</html>
